@@ -1,21 +1,27 @@
-MIT License
-
 Copyright (c) 2026 Origin Reference Reproduction contributors
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No open-source license is granted for versions published under this notice.
+Except as permitted by applicable law or the hosting platform's terms,
+prior written permission from the copyright holders is required to use,
+copy, modify, distribute, sublicense, or sell this project's code,
+documentation, or packaged materials.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Public availability of this repository does not itself grant such permission.
+Contact the repository owner through GitHub to request authorization.
+Third-party software and dependencies remain subject to their own licenses.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This notice applies to versions published under it. It does not revoke or
+replace permissions previously granted for earlier versions, including
+versions previously distributed under the MIT License.
+
+版权所有 (c) 2026 Origin Reference Reproduction contributors
+保留所有权利。
+
+本声明下发布的版本暂不授予开源许可。除适用法律或托管平台条款允许的
+情形外，使用、复制、修改、分发、再许可或销售本项目的代码、文档或
+安装包，须事先取得版权所有者的书面许可。仓库公开展示本身不构成授权。
+如需授权，请通过 GitHub 联系仓库所有者。第三方软件及依赖适用各自许可。
+
+本声明不撤销或替换此前已就历史版本授予的许可，包括此前按 MIT
+许可证分发的版本。
