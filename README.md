@@ -4,7 +4,9 @@
 
 适合论文配图复现、已有图件美化，以及多张科研图的样式统一。交付内容包括原生 OPJU 项目与 PNG、PDF、TIF 导出文件。
 
-[下载技能安装包](https://github.com/Huabuyudeqiu/origin-reference-reproduction/raw/refs/heads/main/origin-reference-reproduction-public.zip) · [EditaPlot 运行时](https://github.com/hang-jin/editaplot) · [MIT 许可证](LICENSE)
+[下载技能安装包](https://github.com/Huabuyudeqiu/origin-reference-reproduction/raw/refs/heads/main/origin-reference-reproduction-public.zip) · [EditaPlot 运行时](https://github.com/hang-jin/editaplot) · [版权声明](LICENSE)
+
+**版权状态：保留所有权利，暂不授予开源许可。** 除适用法律或托管平台条款允许的情形外，使用、修改、分发或商用前请先取得版权所有者书面授权。以下安装与操作说明不构成授权。
 
 ## 功能与默认样式
 
@@ -210,4 +212,8 @@ origin-reference-reproduction/
 
 ## 许可证与依赖致谢
 
-本项目采用 [MIT License](LICENSE)，安装包内也包含许可证。实际绘图依赖 [EditaPlot](https://github.com/hang-jin/editaplot)，该项目适用其自己的许可证。Origin / OriginPro 是 OriginLab 的商业软件，其商标和许可属于各自权利人。本项目与 OriginLab 无隶属或官方背书关系。
+本项目当前**保留所有权利，暂不授予开源许可**，详见 [版权声明](LICENSE)，安装包内也包含同一声明。除适用法律或托管平台条款允许的情形外，使用、修改、分发或商用前须取得版权所有者书面授权。公开展示本身不构成授权。
+
+本次声明适用于此后按该声明发布的版本；此前按 MIT 发布的历史版本仍适用原许可，不作追溯撤销。此前的 MIT 安装包对应提交为 `fc6251420b0df9c02dbc674063e69add1fda9c3c`。
+
+实际绘图依赖 [EditaPlot](https://github.com/hang-jin/editaplot)，该项目适用其自己的许可证。Origin / OriginPro 是 OriginLab 的商业软件，其商标和许可属于各自权利人。本项目与 OriginLab 无隶属或官方背书关系。
